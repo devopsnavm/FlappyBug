@@ -1,7 +1,7 @@
 import buildPreset from "../src"
 import { fixtures, titles, check } from "./core"
 
-describe("Node6", () => {
+describe("Node v6", () => {
   const options = buildPreset(null, {
     modules: false,
     target: "node6",
